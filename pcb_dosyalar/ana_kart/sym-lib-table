@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "takim")(type "KiCad")(uri "${KIPRJMOD}/takim.kicad_sym")(options "")(descr "Takim ozel semboller"))
+)
